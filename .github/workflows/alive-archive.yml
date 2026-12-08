@@ -45,8 +45,8 @@ jobs:
                   except:
                       print("Wake button not found (app may already be awake).")
 
-                  page.wait_for_timeout(25000)
-                  print("Waited 25 seconds for full load.")
+                  page.wait_for_timeout(60000)
+                  print("Waited 60 seconds for full load.")
 
                   page.close()
 
